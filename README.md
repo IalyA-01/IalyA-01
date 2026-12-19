@@ -22,18 +22,6 @@
 
 ###
 
-<div data-importer="socials" align="center">
-  <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="linkedin logo"  />
-  <a href="+261386959920" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Whatsapp&logo=whatsapp&label=&color=25D366&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="whatsapp logo"  />
-  </a>
-  <a href="ialyandriamahandry01@gmail.com" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="gmail logo"  />
-  </a>
-</div>
-
-###
-
 <h3 data-importer="text" align="left">Language and tools</h3>
 
 ###
@@ -78,6 +66,18 @@
   <img src="https://raw.githubusercontent.com/IalyA-01/IalyA-01/stats-output/stats.svg?hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=gotham&locale=en&hide_border=true&order=1" height="250" alt="stats graph" /> <br>
   <img src="https://streak-stats.demolab.com?user=IalyA-01&locale=en&mode=daily&theme=gotham&hide_border=true&border_radius=0&order=3" height="220" alt="streak graph"  />
 </div>
+
+###
+
+<h3 data-importer="text" align="left">Connect with me</h3>
+
+###
+
+<p data-importer="text" align="left">My Whatsapp : +261386959920<br><br>My Gmail : ialyandrimahandry01@gmail.com</p>
+
+###
+
+<h1 data-importer="text" align="center">Let's build something useful and innovative together !</h1>
 
 ###
 
