@@ -65,8 +65,10 @@
 <div data-importer="techs" align="center">
   <img width="50" height="50" src="https://img.icons8.com/color/48/nmap.png" alt="nmap"/>
   <img width="50" height="50" src="https://img.icons8.com/color/48/metasploit.png" alt="metasploit"/>
-  <img width="50" height="50" src="https://img.icons8.com/ios/50/burp-suite.png" alt="burp-suite"/>
-  <img width="85" height="50" src="https://cdn.brandfetch.io/idjOWDlm8o/w/226/h/110/theme/dark/logo.png?c=1dxbfHSJFAPEGdCLU4o5B" alt="aircrack-ng"/>
+  <img width="50" height="50" src="https://img.icons8.com/deco/48/burp-suite.png" alt="burp-suite"/>
+  <img width="95" height="50" src="https://cdn.brandfetch.io/idjOWDlm8o/w/226/h/110/theme/dark/logo.png?c=1dxbfHSJFAPEGdCLU4o5B" alt="aircrack-ng"/>
+  <img width="50" height="50" src="https://img.icons8.com/nolan/64/wireshark--v1.png" alt="wireshark--v1"/>
+  <img width="75" height="75" src="https://img.icons8.com/plasticine/100/kali-linux.png" alt="kali-linux"/>
 </div>
 
 ###
