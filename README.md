@@ -79,6 +79,8 @@
   <img width="18" />
   <img width="50" height="50" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPuLvi_NMfNeG_0MSO5BspO0usmnBRXYil5LAU3BMA6w&s=10" alt="bloodhound"/>
   <img width="18" />
+  <img width="50" height="50" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRvSRiENC6qrP2h_flKlQNM9b3XuPMeCdQurj--2HyoGA&s=10" alt="owasp"/>
+  <img width="18" />
 </div>
 
 ###
