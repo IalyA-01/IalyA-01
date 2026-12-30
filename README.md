@@ -64,12 +64,19 @@
 
 <div data-importer="techs" align="center">
   <img width="50" height="50" src="https://img.icons8.com/color/48/nmap.png" alt="nmap"/>
+  <img width="18" />
   <img width="50" height="50" src="https://img.icons8.com/color/48/metasploit.png" alt="metasploit"/>
+  <img width="18" />
   <img width="50" height="50" src="https://cdn.jsdelivr.net/npm/@thesvg/static@latest/dist/svg/burp-suite/default.svg" alt="burp-suite"/>
+  <img width="18" />
   <img width="95" height="50" src="https://cdn.brandfetch.io/idjOWDlm8o/w/226/h/110/theme/dark/logo.png?c=1dxbfHSJFAPEGdCLU4o5B" alt="aircrack-ng"/>
+  <img width="18" />
   <img width="50" height="50" src="https://img.icons8.com/nolan/64/wireshark--v1.png" alt="wireshark--v1"/>
+  <img width="18" />
   <img width="50" height="50" src="https://img.icons8.com/plasticine/100/kali-linux.png" alt="kali-linux"/>
+  <img width="18" />
   <img width="50" height="50" src="https://www.kali.org/tools/nikto/images/nikto-logo.svg" alt="nikto"/>
+  <img width="18" />
 </div>
 
 ###
