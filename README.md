@@ -58,6 +58,16 @@
 
 ###
 
+<h3 data-importer="text" align="left">Cybersecurity Tools</h3>
+
+###
+
+<div data-importer="techs" align="center">
+  <img width="35" height="35" src="https://img.icons8.com/color/48/nmap.png" alt="nmap"/>
+</div>
+
+###
+
 <h3 data-importer="text" align="left">My Stats</h3>
 
 ###
