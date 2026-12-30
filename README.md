@@ -18,7 +18,7 @@
 
 ###
 
-<p data-importer="text" align="left">My name's Ialy, Andriamahandry Ialy. <br>Software developer & M1 student at Ecole Nationale d'Informatique  | Cybersecurity & networking enthusiast | Linux (CachyOS/Hyprland) & Windows<br><br>I'm a software developer and Master's student passionate about Linux, networking, and cybersecurity. I build desktop tools and backend systems in Python, and I like turning complex problems into clean, secure, maintainable software. My curiosity for security shows in my work and in my experiments: I analyze network traffic with Scapy, monitor per-application bandwidth usage, explore penetration testing tools on Linux, and design systems with security built in from the start. I run CachyOS with Hyprland and enjoy tuning my environment for performance and productivity.</p>
+<p data-importer="text" align="left">My name's Ialy, Andriamahandry Ialy. <br>Software developer & M1 student at Ecole Nationale d'Informatique located at Madagascar  | Cybersecurity & networking enthusiast | Linux (CachyOS/Hyprland) & Windows<br><br>I'm passionate about Linux, networking, and cybersecurity. I build desktop tools and backend systems in Python, and I like turning complex problems into clean, secure, maintainable software. My curiosity is based on exploring penetration testing tools, cybersecurity advanced techniques and design systems with security built in from the start. As part-time developper, I like experiencing about web applications too.<br><br>I also work on  CachyOS with Hyprland and enjoy tuning my environment for performance and productivity.</p>
 
 ###
 
@@ -64,7 +64,8 @@
 
 <div data-importer="stats" align="center">
   <img src="https://raw.githubusercontent.com/IalyA-01/IalyA-01/stats-output/stats.svg?hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=gotham&locale=en&hide_border=true&order=1" height="250" alt="stats graph" /> <br>
-  <img src="https://streak-stats.demolab.com?user=IalyA-01&locale=en&mode=daily&theme=gotham&hide_border=true&border_radius=0&order=3" height="220" alt="streak graph"  />
+  <img src="https://streak-stats.demolab.com?user=IalyA-01&locale=en&mode=daily&theme=gotham&hide_border=true&border_radius=0&order=3" height="220" alt="streak graph" /> <br>
+  <img src="https://raw.githubusercontent.com/IalyA-01/IalyA-01/languages-output/languages.svg?locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=gotham&hide_border=true&order=2" height="150" alt="languages graph"  />
 </div>
 
 ###
@@ -77,7 +78,7 @@
 
 ###
 
-<h1 data-importer="text" align="center">Let's build something useful and innovative together !</h1>
+<h1 data-importer="text" align="center">Let's build something useful and innovate together !</h1>
 
 ###
 
